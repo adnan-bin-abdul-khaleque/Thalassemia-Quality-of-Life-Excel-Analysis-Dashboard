@@ -1,4 +1,4 @@
-# Thalassemia Quality of Life (SF-36) – Excel Analysis & Dashboard
+# Thalassemia Quality of Life – Excel Analysis & Dashboard
 
 An interactive Excel report analysing the quality of life (QoL) of 356 patients with thalassemia, measured with the SF-36 questionnaire. The workbook contains an executive dashboard, a KPI and commentary summary, and the formula-driven tables behind every chart.
 
